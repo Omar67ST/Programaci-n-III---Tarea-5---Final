@@ -1,8 +1,6 @@
 # Motor de búsqueda para plataformas de streaming
 
 CURSO: Programación III
-Enlace de repositorio de GitHub: https://github.com/ALexx-Carri/ProyectoProgaIII
-
 ---
 
 ## INTEGRANTES
